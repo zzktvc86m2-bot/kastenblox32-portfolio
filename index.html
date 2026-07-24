@@ -5,7 +5,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Kastenblox32 - Portfolio</title>
     <link rel="stylesheet" href="styles.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
 </head>
 <body>
     <!-- Navigation -->
@@ -42,7 +41,7 @@
         <div class="container">
             <h2 class="section-title">About Me</h2>
             <div class="about-content">
-                <p>Hello! My name is Kastenblox32, and I'm a 15-year-old passionate about becoming a great designer and developer. I'm currently learning software development and have big dreams of becoming a BTF developer in the future.</p>
+                <p>Hello! My name is Kastenblox32, and I'm a 15-year-old passionate about becoming a great designer and developer. I'm currently learning software development and have big dreams of building amazing projects and improving every day.</p>
                 <p>I believe in continuous learning and pushing myself to improve every day. My goal is to create beautiful and functional digital experiences that solve real-world problems.</p>
                 <div class="about-stats">
                     <div class="stat">
@@ -68,32 +67,32 @@
             <h2 class="section-title">Skills & Technologies</h2>
             <div class="skills-grid">
                 <div class="skill-card">
-                    <i class="fab fa-html5"></i>
+                    <i data-lucide="file-code" class="icon"></i>
                     <h3>HTML5</h3>
                     <p>Web Structure</p>
                 </div>
                 <div class="skill-card">
-                    <i class="fab fa-css3-alt"></i>
+                    <i data-lucide="palette" class="icon"></i>
                     <h3>CSS3</h3>
                     <p>Styling & Design</p>
                 </div>
                 <div class="skill-card">
-                    <i class="fab fa-js-square"></i>
+                    <i data-lucide="zap" class="icon"></i>
                     <h3>JavaScript</h3>
                     <p>Interactivity</p>
                 </div>
                 <div class="skill-card">
-                    <i class="fab fa-python"></i>
+                    <i data-lucide="terminal" class="icon"></i>
                     <h3>Python</h3>
                     <p>Backend Development</p>
                 </div>
                 <div class="skill-card">
-                    <i class="fab fa-github"></i>
+                    <i data-lucide="github" class="icon"></i>
                     <h3>Git & GitHub</h3>
                     <p>Version Control</p>
                 </div>
                 <div class="skill-card">
-                    <i class="fas fa-palette"></i>
+                    <i data-lucide="layout" class="icon"></i>
                     <h3>Design</h3>
                     <p>UI/UX Design</p>
                 </div>
@@ -147,15 +146,15 @@
             <p class="contact-subtitle">Let's connect and create something amazing together!</p>
             <div class="contact-links">
                 <a href="https://github.com/zzktvc86m2-bot" class="contact-link" target="_blank">
-                    <i class="fab fa-github"></i>
+                    <i data-lucide="github" class="icon"></i>
                     <span>GitHub</span>
                 </a>
                 <a href="mailto:kastenblox32@example.com" class="contact-link">
-                    <i class="fas fa-envelope"></i>
+                    <i data-lucide="mail" class="icon"></i>
                     <span>Email</span>
                 </a>
                 <a href="https://discord.com" class="contact-link" target="_blank">
-                    <i class="fab fa-discord"></i>
+                    <i data-lucide="message-circle" class="icon"></i>
                     <span>Discord</span>
                 </a>
             </div>
@@ -170,6 +169,8 @@
         </div>
     </footer>
 
+    <script src="https://cdn.jsdelivr.net/npm/lucide@latest/dist/lucide.min.js"></script>
     <script src="script.js"></script>
+    <script>document.addEventListener('DOMContentLoaded', function(){ if(window.lucide) lucide.replace(); });</script>
 </body>
 </html>
